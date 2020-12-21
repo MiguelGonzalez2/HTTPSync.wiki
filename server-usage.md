@@ -1,4 +1,4 @@
-# Server usage.
+# Server usage
 
 This is a copy of the project's _readme_.
 
